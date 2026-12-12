@@ -153,7 +153,7 @@
   <div class="dd sites">
     <button id="ddBtn" aria-haspopup="true">Deluxe websites ▾</button>
     <div class="menu" id="menu">
-      <a href="https://deluxe-main.vercel.app/" target="_blank" rel="noopener">Deluxe Main<small>Your Deluxe account</small></a>
+      <a href="https://deluxemain.com/" target="_blank" rel="noopener">Deluxe Main<small>Your Deluxe account</small></a>
       <a href="https://deluxe-drive-xi.vercel.app" target="_blank" rel="noopener">Deluxe Drive<small>Keep and share your files</small></a>
       <a href="https://deluxe-docs-qtp5.vercel.app" target="_blank" rel="noopener">Deluxe Docs<small>Open PDFs, Word, Excel and slides</small></a>
       <a href="https://deluxe-translate-app.vercel.app" target="_blank" rel="noopener">Deluxe Translate<small>Text and photos, 100+ languages</small></a>
@@ -170,7 +170,7 @@
       <button class="mi" id="deviceCode">Sign in on another device</button>
       <button class="mi" id="useCode">Use a code from another device</button>
       <button class="mi" id="importOld">Bring over an older Deluxe Mail inbox</button>
-      <a class="mi" id="acctLink" href="https://deluxe-main.vercel.app/" target="_blank" rel="noopener">Your Deluxe account</a>
+      <a class="mi" id="acctLink" href="https://deluxemain.com/" target="_blank" rel="noopener">Your Deluxe account</a>
       <button class="mi" id="logout">Sign out</button>
     </div>
   </div>
@@ -186,7 +186,7 @@
     <button class="primary" style="width:100%;margin-top:8px;padding:12px" id="authSubmit">Sign in with Deluxe Main</button>
     <button style="width:100%;margin-top:10px;padding:12px" id="codeBtn">Use a code from another device</button>
     <button style="width:100%;margin-top:10px;padding:12px" id="guestBtn">Continue as guest</button>
-    <p class="sub" style="font-size:13px;text-align:center;margin-top:12px">No account yet? <a id="mainLink" href="https://deluxe-main.vercel.app/" target="_blank" rel="noopener">Create one on Deluxe Main</a></p>
+    <p class="sub" style="font-size:13px;text-align:center;margin-top:12px">No account yet? <a id="mainLink" href="https://deluxemain.com/" target="_blank" rel="noopener">Create one on Deluxe Main</a></p>
   </div>
 </section>
 
@@ -242,7 +242,7 @@
 // shortcut: if deluxe.js is still loading after 6s, show the sign-in card instead of a blank page (the main script below waits for it)
 setTimeout(function () { if (!window.Deluxe) document.getElementById("authView").classList.remove("hide"); }, 6000);
 </script>
-<script src="https://deluxe-main.vercel.app/deluxe.js" data-app="mail"></script>
+<script src="https://deluxemain.com/deluxe.js" data-app="mail"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const state = { folder: "inbox", msgs: [], filter: "all", q: "", openKey: null };
