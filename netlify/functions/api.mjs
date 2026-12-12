@@ -24,7 +24,7 @@ export const config = { path: "/api/*" };
 // The mail domain. It must be a domain you own, with its MX records pointing
 // at an inbound email service (see README). Change it with MAIL_DOMAIN.
 const DOMAIN = String(process.env.MAIL_DOMAIN || "deluxemail.com").toLowerCase().replace(/^@/, "");
-const MAIN = String(process.env.MAIN_URL || "https://deluxe-drive.deluxelordd.workers.dev/main").replace(/\/+$/, "");
+const MAIN = String(process.env.MAIN_URL || "https://drive.deluxemain.com/main").replace(/\/+$/, "");
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
     status,
